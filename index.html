@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wedding of Ella & Olan</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF6EC; --cream:#F1E8D6; --olive:#6B7340; --burgundy:#5E1B22;
+  --wood:#3B2418; --wood2:#5A3826; --pearl:#FFFDF8; --ink:#2B1E18;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#e9e1d2;color:var(--ink);overflow-x:hidden}
+.app{max-width:480px;margin:auto;background:var(--ivory);min-height:100vh;position:relative;overflow:hidden;
+  background-image:radial-gradient(rgba(94,27,34,.05) 1px,transparent 1px);background-size:14px 14px}
+.script{font-family:'Great Vibes',cursive}
+.hand{font-family:Caveat,cursive}
+section{padding:70px 22px;position:relative;text-align:center}
+.wood{background:linear-gradient(135deg,var(--wood),var(--wood2) 50%,var(--wood));
+  background-image:repeating-linear-gradient(95deg,rgba(255,255,255,.03) 0 2px,transparent 2px 9px),linear-gradient(135deg,var(--wood),var(--wood2) 50%,var(--wood));color:var(--cream)}
+.tape{position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);width:90px;height:24px;
+  background:repeating-linear-gradient(45deg,rgba(107,115,64,.55) 0 6px,rgba(241,232,214,.7) 6px 12px);opacity:.9}
+.star{position:absolute;color:var(--burgundy);font-size:18px;animation:twinkle 2.5s infinite}
+.star.w{color:#fff}
+@keyframes twinkle{50%{opacity:.3;transform:scale(.8) rotate(20deg)}}
+.pearls{height:14px;background:radial-gradient(circle,#fff 45%,#d9d1c3 60%,transparent 62%) 0 0/14px 14px repeat-x;filter:drop-shadow(0 1px 1px rgba(0,0,0,.2))}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--burgundy);color:#fff;border:none;border-radius:30px;
+  padding:12px 26px;font-family:Poppins;font-size:14px;cursor:pointer;box-shadow:0 6px 14px rgba(94,27,34,.35);text-decoration:none;transition:.2s}
+.btn:active{transform:scale(.96)}
+.btn.o{background:var(--olive)}
+.reveal{opacity:0;transform:translateY(30px);transition:1s ease}
+.reveal.show{opacity:1;transform:none}
+.flower{position:absolute;width:150px;pointer-events:none}
+/* COVER */
+#cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px}
+#cover h1{font-size:64px;color:var(--burgundy);line-height:1}
+.date{letter-spacing:6px;color:var(--olive);font-weight:500;margin:6px 0 14px}
+.sticker{filter:drop-shadow(0 0 0 #fff) drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.guest{position:relative;background:#fff;padding:18px 24px 14px;margin:18px 0;transform:rotate(-1.5deg);box-shadow:0 4px 10px rgba(0,0,0,.12);min-width:250px}
+.guest small{font-size:11px;letter-spacing:2px;color:var(--olive)}
+.guest h3{font-family:Caveat;font-size:28px;color:var(--burgundy)}
+.note{font-size:11px;color:#8a7b6c;margin-top:8px}
+/* MUSIC */
+#musicBtn{position:fixed;bottom:18px;right:max(18px,calc(50% - 222px));width:46px;height:46px;border-radius:50%;
+  background:var(--burgundy);color:#fff;border:3px solid var(--pearl);display:none;z-index:50;cursor:pointer;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+#musicBtn.spin{animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* SECTION 2 */
+.green{color:var(--olive)}
+.tags{display:flex;justify-content:center;gap:34px;margin:30px 0;position:relative}
+.tag{width:135px;height:200px;border-radius:18px;padding:18px 8px;position:relative;box-shadow:0 8px 16px rgba(0,0,0,.3)}
+.tag::before{content:"";position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--ivory);border:4px solid #c9b48a}
+.tag.l::before{right:8px}.tag.r::before{left:8px}
+.cord{position:absolute;top:50%;left:50%;width:70px;transform:translate(-50%,-50%);height:30px;z-index:2}
+.pcard{position:relative;background:#fff;padding:34px 20px 24px;margin:40px 6px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.pcard:nth-of-type(odd){transform:rotate(-1.5deg)}.pcard.g{transform:rotate(1.5deg)}
+.pcard .nick{font-size:56px;color:var(--burgundy);line-height:1.1}
+.pcard h4{font-weight:600;margin:4px 0}
+.pcard p{font-size:13px;color:#5b4c40}
+.addr{display:flex;gap:6px;justify-content:center;font-size:12px;margin-top:10px;color:var(--olive)}
+.side{position:absolute;width:70px;top:-10px}
+/* COUNTDOWN */
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.cd div{background:rgba(250,246,236,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 0}
+.cd b{display:block;font-size:26px;color:#fff}.cd span{font-size:11px;letter-spacing:1px}
+.disco{width:70px;height:70px;border-radius:50%;margin:0 auto;animation:sway 3s ease-in-out infinite;transform-origin:50% -60px;
+  background:conic-gradient(#ddd,#fff,#999,#eee,#bbb,#fff,#ccc,#ddd);box-shadow:0 0 25px rgba(255,255,255,.5);
+  -webkit-mask:repeating-linear-gradient(0deg,#000 0 7px,rgba(0,0,0,.75) 7px 8px)}
+@keyframes sway{50%{transform:rotate(8deg)}0%,100%{transform:rotate(-8deg)}}
+.string{width:2px;height:50px;background:#ccc;margin:0 auto}
+.cal{background:rgba(0,0,0,.25);border-radius:16px;padding:18px;margin-top:24px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;font-size:13px;margin-top:10px}
+.cal-grid .h{color:#c9b48a;font-weight:600}
+.cal-grid .on{position:relative;color:var(--wood);font-weight:700}
+.cal-grid .on::before{content:"★";position:absolute;inset:-8px 0 0;font-size:32px;color:#fff;z-index:-1;line-height:1}
+.cal-grid .on{z-index:1}
+/* EVENT */
+.ev{background:#fff;border-radius:16px;padding:20px;margin:16px 0;text-align:left;display:flex;gap:14px;align-items:center;border:2px dashed var(--cream);transition:.3s}
+.ev .chk{width:30px;height:30px;border-radius:8px;border:2px solid var(--olive);flex-shrink:0;display:grid;place-items:center;color:#fff;font-weight:700}
+.ev.active{border-color:var(--burgundy)}.ev.active .chk{background:var(--olive)}
+.ev.dim{opacity:.45}
+.ev h4{color:var(--burgundy)}.ev p{font-size:13px}
+iframe{width:100%;height:220px;border:0;border-radius:14px;margin:14px 0}
+/* GIFT */
+.acc{background:linear-gradient(135deg,var(--burgundy),#7d2a33);color:#fff;border-radius:16px;padding:18px;margin:14px 0;text-align:left;position:relative;overflow:hidden}
+.acc::after{content:"✦";position:absolute;right:16px;top:8px;font-size:40px;opacity:.2}
+.acc small{letter-spacing:2px;opacity:.8}.acc b{display:block;font-size:20px;letter-spacing:1px;margin:4px 0}
+.acc button{margin-top:8px;background:var(--pearl);color:var(--burgundy);border:none;border-radius:20px;padding:6px 14px;font-size:12px;cursor:pointer}
+footer{padding:30px;text-align:center}
+footer .script{font-size:34px}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--olive);color:#fff;padding:10px 18px;border-radius:20px;font-size:13px;opacity:0;transition:.3s;z-index:99}
+.toast.show{opacity:1}
+/* TAMU */
+.form{background:#fff;padding:24px;border-radius:16px;text-align:left;box-shadow:0 6px 16px rgba(0,0,0,.1)}
+.form input[type=text],.form textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;font-family:Poppins;margin:8px 0 14px}
+.form textarea{height:200px;font-size:13px}
+.form label{font-size:14px;display:block;margin:6px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+/* CETAK */
+.print-wrap{background:#999;padding:20px;display:flex;flex-direction:column;align-items:center;gap:20px}
+.a5{width:148mm;height:210mm;background:var(--ivory);position:relative;overflow:hidden;padding:14mm;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.3);
+  background-image:radial-gradient(rgba(94,27,34,.05) 1px,transparent 1px);background-size:14px 14px}
+.a5 .frame{position:absolute;inset:7mm;border:1.5px solid var(--burgundy);border-radius:4px}
+.box{display:inline-block;width:14px;height:14px;border:1.5px solid var(--ink);vertical-align:middle;margin-right:8px;text-align:center;line-height:11px;font-size:12px}
+.line{border-bottom:1px dotted var(--ink);min-height:26px;font-family:Caveat;font-size:24px;color:var(--burgundy)}
+@page{size:A5;margin:0}
+@media print{
+  body{background:none}.print-wrap{padding:0;background:none;gap:0}.noprint{display:none!important}
+  .a5{box-shadow:none;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<!-- ====== SVG LIBRARY (chibi & bunga) ====== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- Mempelai wanita chibi berhijab -->
+    <symbol id="bride" viewBox="0 0 120 170">
+      <path d="M20 168 Q24 100 60 92 Q96 100 100 168Z" fill="#fff" stroke="#2b1e18" stroke-width="2.5"/>
+      <path d="M30 168 Q40 130 60 125 Q80 130 90 168" fill="none" stroke="#e8dcc6" stroke-width="2" stroke-dasharray="3 3"/>
+      <path d="M12 150 Q8 70 60 18 Q112 70 108 150 Q90 120 60 118 Q30 120 12 150Z" fill="#f7f1e4" stroke="#2b1e18" stroke-width="2" opacity=".85"/>
+      <path d="M22 92 Q18 30 60 22 Q102 30 98 92 Q96 115 60 118 Q24 115 22 92Z" fill="#EADBC0" stroke="#2b1e18" stroke-width="2.5"/>
+      <ellipse cx="60" cy="72" rx="28" ry="30" fill="#FCE3D2" stroke="#2b1e18" stroke-width="2.5"/>
+      <path d="M32 62 Q60 38 88 62 Q80 46 60 44 Q40 46 32 62Z" fill="#EADBC0" stroke="#2b1e18" stroke-width="2"/>
+      <ellipse cx="49" cy="74" rx="6" ry="8" fill="#2b1e18"/><ellipse cx="71" cy="74" rx="6" ry="8" fill="#2b1e18"/>
+      <circle cx="51" cy="71" r="2.4" fill="#fff"/><circle cx="73" cy="71" r="2.4" fill="#fff"/><circle cx="47" cy="77" r="1.2" fill="#fff"/><circle cx="69" cy="77" r="1.2" fill="#fff"/>
+      <ellipse cx="41" cy="86" rx="5" ry="3" fill="#F4A7A0" opacity=".7"/><ellipse cx="79" cy="86" rx="5" ry="3" fill="#F4A7A0" opacity=".7"/>
+      <path d="M54 88 Q60 94 66 88" fill="none" stroke="#2b1e18" stroke-width="2" stroke-linecap="round"/>
+      <g transform="translate(60 135)">
+        <path d="M-4 0 L-8 28 M4 0 L8 28" stroke="#6B7340" stroke-width="3"/>
+        <circle cx="-10" cy="-4" r="9" fill="#5E1B22" stroke="#2b1e18" stroke-width="1.5"/>
+        <circle cx="8" cy="-6" r="9" fill="#7d2a33" stroke="#2b1e18" stroke-width="1.5"/>
+        <circle cx="0" cy="6" r="8" fill="#fff" stroke="#2b1e18" stroke-width="1.5"/>
+        <path d="M-18 4 Q-24 -6 -14 -10 M18 2 Q24 -8 14 -12" stroke="#6B7340" stroke-width="3" fill="none"/>
+      </g>
+    </symbol>
+    <!-- Mempelai pria chibi -->
+    <symbol id="groom" viewBox="0 0 120 170">
+      <path d="M22 168 Q24 108 60 100 Q96 108 98 168Z" fill="#2A2522" stroke="#2b1e18" stroke-width="2.5"/>
+      <path d="M50 102 L60 140 L70 102Z" fill="#fff" stroke="#2b1e18" stroke-width="2"/>
+      <path d="M56 106 L60 132 L64 106Z" fill="#5E1B22"/>
+      <path d="M48 104 L60 116 L50 140 M72 104 L60 116 L70 140" fill="none" stroke="#111" stroke-width="2"/>
+      <ellipse cx="60" cy="66" rx="32" ry="34" fill="#FCE3D2" stroke="#2b1e18" stroke-width="2.5"/>
+      <path d="M26 64 Q22 26 60 24 Q100 24 94 64 Q90 46 76 42 Q70 52 54 46 Q40 50 30 46 Q28 54 26 64Z" fill="#1a1412" stroke="#2b1e18" stroke-width="2"/>
+      <ellipse cx="48" cy="70" rx="6" ry="8" fill="#2b1e18"/><ellipse cx="72" cy="70" rx="6" ry="8" fill="#2b1e18"/>
+      <circle cx="50" cy="67" r="2.4" fill="#fff"/><circle cx="74" cy="67" r="2.4" fill="#fff"/><circle cx="46" cy="73" r="1.2" fill="#fff"/><circle cx="70" cy="73" r="1.2" fill="#fff"/>
+      <ellipse cx="38" cy="82" rx="5" ry="3" fill="#F4A7A0" opacity=".7"/><ellipse cx="82" cy="82" rx="5" ry="3" fill="#F4A7A0" opacity=".7"/>
+      <path d="M53 84 Q60 91 67 84" fill="none" stroke="#2b1e18" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="80" cy="120" r="4" fill="#5E1B22"/>
+    </symbol>
+    <!-- Anthurium -->
+    <symbol id="anthurium" viewBox="0 0 100 100">
+      <path d="M50 90 Q48 60 30 40" stroke="#6B7340" stroke-width="3" fill="none"/>
+      <path d="M30 40 C5 30 10 5 30 12 C40 2 60 10 50 28 C46 38 38 42 30 40Z" fill="#5E1B22" stroke="#3a0f14" stroke-width="1.5"/>
+      <path d="M32 26 Q40 16 46 10" stroke="#E9D9A6" stroke-width="4" stroke-linecap="round"/>
+      <path d="M52 90 Q60 60 80 50" stroke="#6B7340" stroke-width="3" fill="none"/>
+      <path d="M80 50 C100 40 98 18 80 24 C70 14 54 26 64 40 C68 48 74 52 80 50Z" fill="#7d2a33" stroke="#3a0f14" stroke-width="1.5"/>
+      <path d="M50 92 Q30 80 20 70 Q40 66 50 92Z" fill="#6B7340"/>
+    </symbol>
+    <!-- Calla lily -->
+    <symbol id="calla" viewBox="0 0 100 100">
+      <path d="M40 98 Q42 60 36 36 M60 98 Q58 60 66 30" stroke="#6B7340" stroke-width="3" fill="none"/>
+      <path d="M36 36 C20 30 22 6 36 4 C44 12 48 24 36 36Z" fill="#5E1B22" stroke="#3a0f14" stroke-width="1.5"/>
+      <path d="M66 30 C80 22 80 0 66 0 C58 8 56 20 66 30Z" fill="#4a141a" stroke="#3a0f14" stroke-width="1.5"/>
+      <path d="M50 98 Q70 80 86 74 Q76 92 50 98Z" fill="#6B7340"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="app" id="app"></div>
+<audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
+<button id="musicBtn" aria-label="Musik">♫</button>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ====== DATA ====== */
+const WEDDING = new Date('2027-01-24T08:00:00+07:00');
+const MAPS = 'https://maps.app.goo.gl/mqSQiUwQzyAajbg8A?g_st=iw';
+const SESI = {
+  1:{t:'Akad dan Intimate Celebration',j:'08.00 - 12.00 WIB'},
+  2:{t:'Jamuan Kasih',j:'12.00 - 15.00 WIB'}
+};
+const q = new URLSearchParams(location.search);
+const guest = q.get('to') || '';
+const sesi = (q.get('sesi')||'').split(',').filter(s=>SESI[s]);
+const esc = s => s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg = (id,w,cls='') => `<svg class="${cls}" width="${w}" viewBox="0 0 ${id==='bride'||id==='groom'?'120 170':'100 100'}"><use href="#${id}"/></svg>`;
+const couple = w => `<div class="sticker" style="display:flex;justify-content:center;align-items:flex-end">${svg('bride',w)}<div style="margin-left:-${w*.25}px">${svg('groom',w)}</div></div>`;
+const stars = (arr,w='') => arr.map(([t,l,s])=>`<span class="star ${w}" style="top:${t}%;left:${l}%;font-size:${s||16}px;animation-delay:${Math.random()*2}s">★</span>`).join('');
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
+function copy(txt){navigator.clipboard.writeText(txt).then(()=>toast('Berhasil disalin ✓'))}
+
+/* ====== ROUTER ====== */
+const path = (q.get('p') || location.pathname.replace(/\/+$/,'').split('/').pop() || '').toLowerCase();
+if(path==='tamu') renderTamu();
+else if(path==='cetak') renderCetak();
+else renderHome();
+
+/* ====== HALAMAN UTAMA ====== */
+function renderHome(){
+  const app=document.getElementById('app');
+  app.innerHTML = `
+  <section id="cover">
+    <svg class="flower" style="top:-10px;left:-20px;transform:rotate(-15deg)" viewBox="0 0 100 100"><use href="#anthurium"/></svg>
+    <svg class="flower" style="bottom:-10px;right:-20px;transform:rotate(165deg)" viewBox="0 0 100 100"><use href="#calla"/></svg>
+    ${stars([[8,70,20],[20,12],[60,8,14],[75,85,18],[40,90]])}
+    <div class="pearls" style="position:absolute;top:0;left:20%;right:20%;opacity:.9"></div>
+    <p class="hand green" style="font-size:24px">the wedding of</p>
+    <h1 class="script">Ella & Olan</h1>
+    <p class="date">24 . 01 . 2027</p>
+    ${couple(130)}
+    <div class="guest"><span class="tape"></span>
+      <small>KEPADA YTH.</small><p style="font-size:12px">Bapak/Ibu/Saudara/i</p>
+      <h3>${esc(guest||'Tamu Undangan')}</h3>
+    </div>
+    <button class="btn" id="openBtn">✉ Buka Undangan</button>
+    <p class="note">Musik akan diputar saat undangan dibuka</p>
+  </section>
+
+  <div id="content" style="display:none">
+  <section id="mempelai">
+    ${stars([[5,10],[10,85,20],[30,5,12]])}
+    <p class="hand green reveal" style="font-size:28px">Celebrating The Wedding of</p>
+    <div class="tags reveal">
+      <div class="tag wood l"><div class="sticker">${svg('bride',100)}</div><p class="script" style="font-size:28px;color:#fff">Ella</p></div>
+      <svg class="cord" viewBox="0 0 70 30"><path d="M0 8 Q35 30 70 22 M0 22 Q35 0 70 8" stroke="#fff" stroke-width="5" stroke-dasharray="0.1 7" stroke-linecap="round" fill="none"/></svg>
+      <div class="tag wood r"><div class="sticker">${svg('groom',100)}</div><p class="script" style="font-size:28px;color:#fff">Olan</p></div>
+    </div>
+    <p class="reveal" style="font-size:13px">Dua hati yang dipertemukan dari Jawa Timur dan Kalimantan Barat,<br>
+      <span class="script" style="font-size:30px;color:var(--burgundy)">Ella &amp; Olan</span><br>dengan izin Allah melangkah ke ikatan suci pernikahan.</p>
+
+    <div class="pcard reveal"><span class="tape"></span>
+      <svg class="side" style="right:-22px" viewBox="0 0 100 100"><use href="#anthurium"/></svg>
+      <div class="sticker">${svg('bride',120)}</div>
+      <p class="hand green" style="font-size:20px">the bride</p>
+      <p class="nick script">Ella</p>
+      <h4>Nurul Laeilatun Ni'mah, S.H.</h4>
+      <p>Putri Pertama dari Bapak Hariyono &amp; Ibu Mulyati (Almh.)</p>
+      <p class="addr">📍 <span>Dusun Bedah RT 004 RW 001, Bedahlawak, Tembelang, Jombang, Jawa Timur</span></p>
+    </div>
+    <p class="script reveal" style="font-size:50px;color:var(--olive)">&amp;</p>
+    <div class="pcard g reveal"><span class="tape"></span>
+      <svg class="side" style="left:-22px" viewBox="0 0 100 100"><use href="#calla"/></svg>
+      <div class="sticker">${svg('groom',120)}</div>
+      <p class="hand green" style="font-size:20px">the groom</p>
+      <p class="nick script">Olan</p>
+      <h4>Olan Hidayat</h4>
+      <p>Putra Kedua dari Bapak Ade Febriana (Almh.) &amp; Ibu Agustina</p>
+      <p class="addr">📍 <span>Jl. Gajah Mada Gg. Usaha, Desa Sukabangun, Delta Pawan, Ketapang, Kalimantan Barat</span></p>
+    </div>
+  </section>
+
+  <section class="wood" id="countdown">
+    <div class="pearls" style="position:absolute;top:10px;left:0;right:0"></div>
+    ${stars([[18,15],[22,80,20],[40,90,12],[70,6]],'w')}
+    <div class="string"></div><div class="disco"></div>
+    <p class="hand reveal" style="font-size:22px;margin-top:20px;color:#c9b48a">OUR BIG DAY AWAITS</p>
+    <div class="cd reveal" id="cd"></div>
+    <div class="cal reveal">
+      <p class="script" style="font-size:34px;color:#fff">January 2027</p>
+      <div class="cal-grid" id="cal"></div>
+    </div>
+  </section>
+
+  <section id="acara">
+    ${stars([[6,10],[12,88,20]])}
+    <p class="script reveal" style="font-size:46px;color:var(--burgundy)">Save The Date</p>
+    <p class="reveal" style="font-size:13px">Minggu, 24 Januari 2027</p>
+    ${[1,2].map(n=>{const on=sesi.includes(String(n));const dim=sesi.length&&!on;
+      return `<div class="ev reveal ${on?'active':''} ${dim?'dim':''}"><div class="chk">${on?'✓':''}</div>
+        <div><h4>${n}. ${SESI[n].t}</h4><p>${SESI[n].j}</p>${on?'<p class="hand" style="color:var(--olive);font-size:18px">Anda diundang di sesi ini</p>':''}</div></div>`}).join('')}
+    <div class="reveal" style="margin-top:20px">
+      <p class="hand green" style="font-size:22px">Lokasi</p>
+      <h3 style="color:var(--burgundy)">Warung KUYAKA</h3>
+      <iframe loading="lazy" src="https://maps.google.com/maps?q=Warung%20KUYAKA&output=embed"></iframe>
+      <a class="btn o" href="${MAPS}" target="_blank" rel="noopener">📍 Buka Google Maps</a>
+    </div>
+  </section>
+
+  <section id="gift" style="background:var(--cream)">
+    ${stars([[8,12],[15,85,20]])}
+    <p class="script reveal" style="font-size:46px;color:var(--burgundy)">Wedding Gift</p>
+    <p class="reveal" style="font-size:13px;margin-bottom:10px">Doa restu Anda adalah hadiah terindah bagi kami. Namun jika ingin memberikan tanda kasih, dapat melalui:</p>
+    ${[['BNI','1809923105','Nurul Laeilatun N'],['BRI','002301160925500','Nurul Laeilatun N'],['GoPay','085159009599','Olan Hidayat']].map(a=>`
+      <div class="acc reveal"><small>${a[0]}</small><b>${a[1]}</b><span style="font-size:13px">a.n ${a[2]}</span><br>
+      <button onclick="copy('${a[1]}')">⧉ Salin</button></div>`).join('')}
+  </section>
+
+  <section id="penutup">
+    ${stars([[10,10,20],[20,85],[60,90,12]])}
+    <div class="reveal">${couple(120)}</div>
+    <p class="reveal" style="font-size:13px;font-style:italic;margin:24px 0;line-height:1.8">"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir."<br><b style="font-style:normal">— QS. Ar-Rum: 21</b></p>
+    <p class="hand green reveal" style="font-size:24px">See You at ..</p>
+    <p class="script reveal" style="font-size:44px;color:var(--burgundy)">Our Wedding Day</p>
+  </section>
+  <footer class="wood"><div class="pearls" style="margin-bottom:14px"></div>
+    <p class="hand" style="font-size:20px">With Love,</p><p class="script">Ella &amp; Olan</p></footer>
+  </div>`;
+
+  // Kalender Januari 2027 (1 Jan = Jumat)
+  const cal=document.getElementById('cal');
+  let h=['Min','Sen','Sel','Rab','Kam','Jum','Sab'].map(d=>`<div class="h">${d}</div>`).join('');
+  const first=new Date(2027,0,1).getDay();
+  for(let i=0;i<first;i++)h+='<div></div>';
+  for(let d=1;d<=31;d++)h+=`<div class="${d===24?'on':''}">${d}</div>`;
+  cal.innerHTML=h;
+
+  // Countdown
+  const cd=document.getElementById('cd');
+  const tick=()=>{let s=Math.max(0,(WEDDING-new Date())/1000);
+    const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),Math.floor(s%60)];
+    cd.innerHTML=v.map((x,i)=>`<div><b>${String(x).padStart(2,'0')}</b><span>${['Hari','Jam','Menit','Detik'][i]}</span></div>`).join('')};
+  tick();setInterval(tick,1000);
+
+  // Buka undangan + musik
+  const audio=document.getElementById('bgm'), mb=document.getElementById('musicBtn');
+  const setUI=()=>{mb.textContent=audio.paused?'▶':'♫';mb.classList.toggle('spin',!audio.paused)};
+  document.getElementById('openBtn').onclick=()=>{
+    document.getElementById('content').style.display='block';
+    audio.play().catch(()=>{}).finally(setUI);
+    mb.style.display='block';
+    setTimeout(()=>document.getElementById('mempelai').scrollIntoView({behavior:'smooth'}),80);
+  };
+  mb.onclick=()=>{audio.paused?audio.play():audio.pause();setTimeout(setUI,50)};
+  audio.onplay=audio.onpause=setUI;
+
+  // Animasi scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+
+/* ====== /tamu ====== */
+function renderTamu(){
+  const base=location.origin+location.pathname.replace(/\/?(tamu)?\/?$/,'/');
+  document.getElementById('app').innerHTML=`
+  <section>
+    ${stars([[5,10],[8,85,20]])}
+    <p class="script" style="font-size:44px;color:var(--burgundy)">Buat Link Tamu</p>
+    <p style="font-size:13px;margin-bottom:20px">Undangan Ella &amp; Olan · 24 Januari 2027</p>
+    <div class="form">
+      <b>Nama Tamu</b>
+      <input type="text" id="nm" placeholder="contoh: Bapak Budi & Keluarga">
+      <b>Sesi Undangan</b>
+      <label><input type="checkbox" class="ss" value="1" checked> 1. Akad dan Intimate Celebration (08.00 - 12.00 WIB)</label>
+      <label><input type="checkbox" class="ss" value="2"> 2. Jamuan Kasih (12.00 - 15.00 WIB)</label>
+      <br><b>Link Personal</b>
+      <input type="text" id="lk" readonly>
+      <b>Pesan WhatsApp</b>
+      <textarea id="msg"></textarea>
+      <div class="row">
+        <button class="btn" id="cpL">⧉ Salin Link</button>
+        <button class="btn" id="cpM">⧉ Salin Pesan</button>
+        <a class="btn o" id="wa" target="_blank">Kirim WA</a>
+        <a class="btn o" id="pr" target="_blank">🖨 Versi Cetak</a>
+      </div>
+    </div>
+  </section>`;
+  const nm=document.getElementById('nm');
+  const upd=()=>{
+    const n=nm.value.trim()||'Tamu Undangan';
+    const s=[...document.querySelectorAll('.ss:checked')].map(c=>c.value);
+    const p=new URLSearchParams({to:n,sesi:s.join(',')}).toString();
+    const link=base+'?'+p;
+    const msg=`Assalamu'alaikum Warahmatullahi Wabarakatuh
+
+Kepada Yth.
+Bapak/Ibu/Saudara/i *${n}*
+
+Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengundang Anda untuk hadir di acara pernikahan kami:
+
+*Ella & Olan*
+Minggu, 24 Januari 2027
+${s.map(x=>`✓ ${SESI[x].t}: ${SESI[x].j}`).join('\n')}
+📍 Warung KUYAKA
+
+Detail undangan:
+${link}
+
+Merupakan kebahagiaan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.
+
+Wassalamu'alaikum Warahmatullahi Wabarakatuh
+Ella & Olan`;
+    document.getElementById('lk').value=link;
+    document.getElementById('msg').value=msg;
+    document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
+    document.getElementById('pr').href=base+'cetak?'+p;
+  };
+  document.querySelectorAll('input').forEach(i=>i.oninput=upd);
+  document.getElementById('cpL').onclick=()=>copy(document.getElementById('lk').value);
+  document.getElementById('cpM').onclick=()=>copy(document.getElementById('msg').value);
+  upd();
+}
+
+/* ====== /cetak ====== */
+function renderCetak(){
+  document.body.innerHTML=document.body.innerHTML.replace('<div class="app" id="app"></div>','');
+  const box=n=>`<span class="box">${guest&&sesi.includes(String(n))?'✓':''}</span>`;
+  const wrap=document.createElement('div');wrap.className='print-wrap';
+  wrap.innerHTML=`
+  <button class="btn noprint" onclick="print()">🖨 Cetak / Simpan PDF</button>
+  <div class="a5"><div class="frame"></div>
+    <svg style="position:absolute;top:0;left:0;width:45mm;transform:rotate(-15deg)" viewBox="0 0 100 100"><use href="#anthurium"/></svg>
+    <svg style="position:absolute;bottom:0;right:0;width:45mm;transform:rotate(165deg)" viewBox="0 0 100 100"><use href="#calla"/></svg>
+    <div style="margin-top:22mm">
+      <p class="hand" style="font-size:26px;color:var(--olive)">the wedding of</p>
+      <p class="script" style="font-size:64px;color:var(--burgundy);line-height:1">Ella &amp; Olan</p>
+      <p style="letter-spacing:6px;color:var(--olive);margin:6px 0 12mm">24 . 01 . 2027</p>
+      ${couple(130)}
+      <div style="margin:12mm auto 0;width:85%;text-align:left">
+        <p style="font-size:11px;letter-spacing:2px;color:var(--olive)">KEPADA YTH. Bapak/Ibu/Saudara/i</p>
+        <div class="line">${esc(guest)}</div>
+      </div>
+    </div>
+  </div>
+  <div class="a5"><div class="frame"></div>
+    <div style="margin-top:6mm">
+      <p class="hand" style="font-size:22px;color:var(--olive)">Bismillahirrahmanirrahim</p>
+      <p style="font-size:11px;margin:4px 0 6mm">Dengan memohon rahmat Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami:</p>
+      <p class="script" style="font-size:40px;color:var(--burgundy)">Ella</p>
+      <p style="font-weight:600;font-size:13px">Nurul Laeilatun Ni'mah, S.H.</p>
+      <p style="font-size:10px">Putri Pertama dari Bapak Hariyono &amp; Ibu Mulyati (Almh.)</p>
+      <p class="script" style="font-size:32px;color:var(--olive)">&amp;</p>
+      <p class="script" style="font-size:40px;color:var(--burgundy)">Olan</p>
+      <p style="font-weight:600;font-size:13px">Olan Hidayat</p>
+      <p style="font-size:10px">Putra Kedua dari Bapak Ade Febriana (Almh.) &amp; Ibu Agustina</p>
+      <div style="margin:7mm auto;width:88%;text-align:left;font-size:12px;border-top:1px dashed var(--burgundy);padding-top:5mm">
+        <p style="text-align:center;font-weight:600;margin-bottom:4mm">Minggu, 24 Januari 2027</p>
+        <p style="margin:3mm 0">${box(1)}<b>Akad dan Intimate Celebration</b> · 08.00 - 12.00 WIB</p>
+        <p style="margin:3mm 0">${box(2)}<b>Jamuan Kasih</b> · 12.00 - 15.00 WIB</p>
+        <p style="margin-top:4mm;text-align:center">📍 <b>Warung KUYAKA</b></p>
+      </div>
+      <p style="font-size:9.5px;font-style:italic;line-height:1.5;padding:0 6mm">"...Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang..." — QS. Ar-Rum: 21</p>
+      <p class="hand" style="font-size:18px;margin-top:5mm">With Love,</p>
+      <p class="script" style="font-size:30px;color:var(--burgundy)">Ella &amp; Olan</p>
+    </div>
+  </div>`;
+  document.body.prepend(wrap);
+}
+</script>
+</body>
+</html>
